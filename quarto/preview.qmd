@@ -16,6 +16,12 @@ format:
 Use the light/dark toggle to compare the paired palettes. These examples are
 highlighted without running code. Inline code looks like `train(iris)`.
 
+## Website accent
+
+[Text link](#r), [outline button](#r){.btn-rt}, and
+[solid button](#r){.btn-rt-solid} use the mode's default teal accent.
+Hover over the outline button and use the table of contents to review active links.
+
 ## R
 
 ```r

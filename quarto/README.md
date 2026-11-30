@@ -32,6 +32,11 @@ and callouts. Both color modes import the same partials.
 Change shared appearance here rather than editing consumer copies. The accent
 `$rthighlight` in the two mode files controls links, primary controls, sidebar
 highlights, and the webR run icon. Syntax colors are independent of the accent.
+The default teal is `#346B69` in light mode and `#6CA3A0` in dark mode, matching
+the IDE themes. The light variant preserves the original OKLCH chroma
+(0.058093) and hue (191.5283°), reducing lightness from 0.676412 to 0.49 before
+exporting to sRGB hex for Sass compatibility. It provides 6.08:1 contrast on
+white and 5.68:1 on `#F7F7F7`. Light-mode sidebar hover links retain full opacity.
 The [pkgdown adapter](../pkgdown/README.md) reads these same defaults and syntax
 palettes to style companion API reference sites.
 

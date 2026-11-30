@@ -10,7 +10,9 @@
 
 $theme: "rtemis-light" !default;
 // Website accent; customize this value for each site.
-$rthighlight: #6CA3A0 !default;
+// IDE light-theme teal: OKLCH L 0.49, C 0.058093, h 191.5283deg,
+// exported to sRGB for Quarto's Sass color functions.
+$rthighlight: #346B69 !default;
 $white: #fff !default;
 $gray-200: #ebebeb !default;
 $gray-600: #888 !default;
@@ -156,7 +158,7 @@ $code-color: $code-block-color !default;
 
 .sidebar-item .sidebar-link:hover {
   color: $rthighlight !important;
-  opacity: 0.7 !important;
+  opacity: 1 !important;
 }
 
 .sidebar-item .sidebar-link.active,
