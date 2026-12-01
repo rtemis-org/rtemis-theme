@@ -545,6 +545,21 @@ code {
     color: var(--bs-primary);
 }
 
+// Match inactive TOC text to the chapter navigation. Active and hovered links
+// retain Quarto's accent treatment.
+#quarto-margin-sidebar #TOC {
+    color: $sidebar-fg;
+
+    > h2 {
+        color: inherit;
+    }
+}
+
+#quarto-sidebar .chapter-number,
+#quarto-margin-sidebar #TOC .header-section-number {
+    color: inherit;
+}
+
 // Book front pages opt in with body-classes: rtemis-landing.
 .rtemis-landing {
     #title-block-header,

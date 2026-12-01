@@ -1,0 +1,11 @@
+# Introduction
+
+This preview shows the shared book layout. Open [Reading layout](chapter.qmd) to
+review the chapter, navigation, table of contents, and code surfaces together.
+Use the theme toggle to compare light and dark modes.
+
+## Layout
+
+On a wide screen, fixed gaps separate the sidebars from the reading column.
+The layout stays centered and the text retains a comfortable line length.
+On a narrow screen, Quarto collapses the sidebars and uses its compact layout.

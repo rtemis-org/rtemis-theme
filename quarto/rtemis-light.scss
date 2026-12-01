@@ -28,6 +28,7 @@ $green: #00bc8c !default;
 $cyan: #3498db !default;
 $body-bg: $white !default;
 $body-color: $black !default;
+$sidebar-fg: mix($body-color, $body-bg, 60%) !default;
 $primary: $rthighlight !default;
 $secondary: body-mix(85%) !default;
 $success: $green !default;
@@ -153,7 +154,7 @@ $code-color: $code-block-color !default;
 }
 
 .sidebar-item .sidebar-link {
-  color: hsl(0, 0%, 30%);
+  color: $sidebar-fg;
 }
 
 .sidebar-item .sidebar-link:hover {

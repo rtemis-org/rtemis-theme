@@ -1,0 +1,50 @@
+# Reading layout
+
+A book page brings together three kinds of navigation: the chapters on the left,
+the sections on the right, and previous and next pages below. Muted sidebar text
+distinguishes navigation from the chapter. Fixed gaps separate the sidebars from
+the reading column, keeping the layout within Quarto's usual width limits.
+
+## Code and explanation
+
+The theme pairs neutral code surfaces with the shared rtemis syntax palette.
+Inline code such as `mean(values)` remains part of the surrounding paragraph.
+
+```r
+# Summarize finite observations
+summarize <- function(values, digits = 2L) {
+  values <- values[is.finite(values)]
+  round(c(mean = mean(values), sd = sd(values)), digits)
+}
+
+summarize(c(1, 2, 3, NA_real_))
+```
+
+## Margin content
+
+Quarto's named grid columns still position notes beside the reading column.
+
+::: {.column-margin}
+A margin note remains visible beside the reading column. Content can still
+deliberately span other columns.
+:::
+
+::: {.callout-note}
+The page uses ordinary document scrolling. Section links, keyboard navigation,
+and the book's previous and next links retain their native behavior.
+:::
+
+## Wide content
+
+::: {.column-page}
+| Component | Purpose | Wide layout | Narrow layout |
+|---|---|---|---|
+| Chapter navigation | Move through the book | Left sidebar | Collapsible menu |
+| Chapter | Read the main content | Generous inner gutters | Compact page |
+| Table of contents | Move within a chapter | Right sidebar | Quarto's responsive navigation |
+:::
+
+## Continue reading
+
+Use the table of contents to jump between sections, then the link below to return
+to the introduction.

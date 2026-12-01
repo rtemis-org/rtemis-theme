@@ -1,0 +1,26 @@
+project:
+  type: book
+  resources:
+    - FONT-LICENSE.txt
+
+book:
+  title: "rtemis book preview"
+  navbar:
+    title: "rtemis"
+  chapters:
+    - index.qmd
+    - chapter.qmd
+
+format:
+  html:
+    css: fonts.css
+    theme:
+      light: ../rtemis-light.scss
+      dark: ../rtemis-dark.scss
+    syntax-highlighting:
+      light: ../rtemis-light.theme
+      dark: ../rtemis-dark.theme
+    toc: true
+
+execute:
+  eval: false

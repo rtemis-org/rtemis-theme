@@ -24,3 +24,5 @@ npm-debug.log*
 /quarto/.quarto/
 /quarto/preview.html
 /quarto/preview_files/
+/quarto/book-preview/.quarto/
+/quarto/book-preview/_book/

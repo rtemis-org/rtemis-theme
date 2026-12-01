@@ -29,6 +29,18 @@ families and the compact navbar (0.375rem vertical padding per side). `_rtemis-r
 and spacing helpers, title metadata, DataTables dark styles, cards, buttons,
 and callouts. Both color modes import the same partials.
 
+The shared grid gutter is `3em`, adding space between chapter content and the
+left navigation and right table of contents without stretching the gaps on wide
+screens. Quarto retains its native reading-column limits and centered layout.
+Outer page gutters stay at `1.5em`, including on phones where the sidebars
+collapse. A book can override the inner gutter with
+`format.html.grid.gutter-width` in `_quarto.yml`.
+
+Both sidebars use a muted foreground to distinguish navigation from
+the main text. Active and hovered links retain the theme accent. These colors
+adapt to the light and dark page backgrounds through the shared `$sidebar-fg`
+setting. The chapter remains on the ordinary page background without a card.
+
 Change shared appearance here rather than editing consumer copies. The accent
 `$rthighlight` in the two mode files controls links, primary controls, sidebar
 highlights, and the webR run icon. Syntax colors are independent of the accent.
@@ -155,6 +167,14 @@ quarto preview quarto/preview.qmd
 
 Use the page's light/dark toggle to review the R, Python, Julia, and JSON examples.
 The preview does not execute code or require those language runtimes.
+
+For the three-column book layout, margin notes, and wide content:
+
+```sh
+quarto preview quarto/book-preview
+```
+
+This two-chapter preview also runs without executing code.
 
 Functions are blue, types light blue, named arguments/attributes orange,
 numbers and constants pink, strings teal, and keywords violet. Operators are

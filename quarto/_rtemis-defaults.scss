@@ -4,3 +4,7 @@ $font-family-monospace: "Geist Mono", monospace !default;
 $navbar-padding-y: .375rem !default;
 $navbar-bg: #141414 !default;
 $navbar-fg: #eeeeee !default;
+// Breathing room between the chapter body and the navigation/TOC columns.
+$grid-column-gutter-width: 3em !default;
+// Retain compact outer margins, including when both sidebars collapse.
+$grid-page-gutter: 1.5em !default;
