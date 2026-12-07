@@ -1,5 +1,9 @@
 # Change Log
 
+## Unreleased
+
+- Made Markdown, MDX, and Quarto headings bold in the editor foreground color across all themes.
+
 ## [0.1.3] - 2026-11-25
 
 - Added rtemis-gray with white text and rtemis-light-gray with black text, adjusted syntax colors, and comments close to body text in brightness.
