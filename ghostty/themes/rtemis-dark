@@ -1,0 +1,24 @@
+# Terminal colors from vscode/themes/rtemis-dark-color-theme.json
+background = #131313
+foreground = #E0E0E0
+cursor-color = #6CA3A0
+cursor-text = #131313
+selection-background = #3B3B3B
+selection-foreground = #F4F4F4
+
+palette = 0=#424242
+palette = 1=#F07778
+palette = 2=#6CA3A0
+palette = 3=#DB9557
+palette = 4=#8DB3D6
+palette = 5=#A3A4F8
+palette = 6=#88BDB9
+palette = 7=#E0E0E0
+palette = 8=#9B9B9B
+palette = 9=#F49AA3
+palette = 10=#92C2BF
+palette = 11=#F4BA70
+palette = 12=#4D667C
+palette = 13=#C1C0FB
+palette = 14=#ACD6D3
+palette = 15=#F4F4F4

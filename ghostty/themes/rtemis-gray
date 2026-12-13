@@ -1,0 +1,24 @@
+# Terminal colors from vscode/themes/rtemis-gray-color-theme.json
+background = #414141
+foreground = #FFFFFF
+cursor-color = #FFFFFF
+cursor-text = #414141
+selection-background = #292929
+selection-foreground = #FFFFFF
+
+palette = 0=#242424
+palette = 1=#FEC2BF
+palette = 2=#A3DBD8
+palette = 3=#FFC596
+palette = 4=#AED5F9
+palette = 5=#CACDFF
+palette = 6=#A5DBD6
+palette = 7=#EAEAEA
+palette = 8=#D0D0D0
+palette = 9=#FFC1C6
+palette = 10=#A9DAD6
+palette = 11=#FEC782
+palette = 12=#30485E
+palette = 13=#CDCCFE
+palette = 14=#AED9D6
+palette = 15=#FFFFFF
