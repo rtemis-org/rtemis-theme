@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Made Markdown, MDX, and Quarto headings bold in the editor foreground color across all themes.
+- Set the terminal's magenta to the magenta of numbers and constants in the editor across all themes.
 
 ## [0.1.3] - 2026-11-25
 
